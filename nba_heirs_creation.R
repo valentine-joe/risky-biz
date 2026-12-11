@@ -873,7 +873,6 @@ master_old |>
     median_rsci = median(rsci, na.rm = TRUE)
   )
   
-  
 master %>%
   group_by(rsci_tier, secondgen) %>%
   summarise(
@@ -892,7 +891,6 @@ master_old %>%
     .groups = "drop"
   )
 
-
 master <- master %>%
   mutate(
     rsci_tier = case_when(
@@ -903,7 +901,6 @@ master <- master %>%
     )
   )
 
-  
 tier_results <- master %>%
   group_by(rsci_tier, secondgen) %>%
   summarise(
@@ -923,7 +920,6 @@ tier_results_b <- master_old %>%
   )
 
 print(tier_results_b)
-
 
 ggplot(
   tier_results,
@@ -990,7 +986,6 @@ master_old %>%
     .groups = "drop"
   )
 
-
 ################ Earnings ################
 
 earnings <- master %>%
@@ -1030,7 +1025,6 @@ earnings_b <- master_old %>%
       )
     
   )
-
 
 print(earnings)
 print(earnings_b)
@@ -1192,7 +1186,6 @@ master_old %>%
     vert = mean(lpvert, na.rm = TRUE),
     sprint = mean(sprint, na.rm = TRUE)
   )
-
 
 
 master_combine <- master_old %>%
